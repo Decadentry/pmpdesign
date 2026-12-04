@@ -1,0 +1,36 @@
+{
+ "definition": "CDC/AAP with mild merged into none (3 levels)",
+ "n": 3165,
+ "protocols": [
+  {
+   "protocol": "greedy top-10",
+   "qwk": 0.8415547824480598,
+   "se": 0.006058892730613729
+  },
+  {
+   "protocol": "xgb top-10",
+   "qwk": 0.8067356245512083,
+   "se": 0.00961096484373933
+  },
+  {
+   "protocol": "severity top-10",
+   "qwk": 0.8003115659416282,
+   "se": 0.00944900871685799
+  },
+  {
+   "protocol": "Lin et al. 2026 published list",
+   "qwk": 0.8110001224593768,
+   "se": 0.009232628472191742
+  },
+  {
+   "protocol": "CPI index teeth",
+   "qwk": 0.7745863644396545,
+   "se": 0.010355530947369854
+  },
+  {
+   "protocol": "Ramfjord (with substitutes)",
+   "qwk": 0.6175671767427715,
+   "se": 0.011407303517965123
+  }
+ ]
+}

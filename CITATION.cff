@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the original papers below."
+title: "pmpdesign: design and evaluation of partial-mouth periodontal examination protocols"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+repository-code: "https://github.com/Decadentry/pmpdesign"
+authors:
+  - family-names: "Boustani Hezarani"
+    given-names: "Hossein"
+    orcid: "https://orcid.org/0009-0007-8481-0498"
+    affiliation: "Decadentry"
+keywords:
+  - periodontitis
+  - partial-mouth examination
+  - epidemiology
+  - NHANES
+  - SHAP
+  - survey statistics
+references:
+  - type: article
+    title: "Data-Driven Tooth Selection Enhances Partial-Mouth Periodontal Screening"
+    authors:
+      - family-names: "Lin"
+        given-names: "N"
+      - family-names: "Wang"
+        given-names: "C"
+      - family-names: "Shan"
+        given-names: "Y"
+      - family-names: "Wu"
+        given-names: "Z"
+    journal: "Journal of Dental Research"
+    volume: 105
+    issue: 13
+    start: 1712
+    end: 1720
+    year: 2026
+    doi: "10.1177/00220345261432570"
+  - type: article
+    title: "Exploring periodontitis misclassification mechanisms under partial-mouth protocols"
+    authors:
+      - family-names: "Alshihayb"
+        given-names: "T S"
+      - family-names: "Sharma"
+        given-names: "P"
+      - family-names: "Dietrich"
+        given-names: "T"
+      - family-names: "Heaton"
+        given-names: "B"
+    journal: "Journal of Clinical Periodontology"
+    volume: 49
+    issue: 5
+    start: 448
+    end: 457
+    year: 2022
+    doi: "10.1111/jcpe.13611"

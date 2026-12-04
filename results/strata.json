@@ -1,0 +1,318 @@
+{
+ "model": "xgb",
+ "k": 10,
+ "rows": [
+  {
+   "age": "35-44",
+   "sex": "male",
+   "n_dev": 830,
+   "n_holdout": 391,
+   "stratum_teeth": [
+    37,
+    47,
+    26,
+    27,
+    17,
+    41,
+    16,
+    46,
+    31,
+    45
+   ],
+   "unified": {
+    "qwk": 0.9254782146652497,
+    "inflation_factor_total": 112.47476736837264
+   },
+   "stratum_specific": {
+    "qwk": 0.9345534930969202,
+    "inflation_factor_total": 113.8815036768079
+   },
+   "qwk_difference": {
+    "key": "qwk",
+    "definition": "cdc_aap",
+    "a": "stratum",
+    "b": "unified",
+    "difference": 0.009075278431670442,
+    "se": 0.012494445074979432,
+    "df": 15,
+    "t": 0.7263450579205,
+    "p_value": 0.4788091755959186,
+    "ci_low": -0.01755600084541605,
+    "ci_high": 0.03570655770875693
+   }
+  },
+  {
+   "age": "35-44",
+   "sex": "female",
+   "n_dev": 863,
+   "n_holdout": 472,
+   "stratum_teeth": [
+    27,
+    26,
+    16,
+    46,
+    47,
+    37,
+    31,
+    13,
+    43,
+    45
+   ],
+   "unified": {
+    "qwk": 0.9022704183046955,
+    "inflation_factor_total": 116.48950129545929
+   },
+   "stratum_specific": {
+    "qwk": 0.8153077724262147,
+    "inflation_factor_total": 137.54914914491738
+   },
+   "qwk_difference": {
+    "key": "qwk",
+    "definition": "cdc_aap",
+    "a": "stratum",
+    "b": "unified",
+    "difference": -0.0869626458784808,
+    "se": 0.017001532206706225,
+    "df": 15,
+    "t": -5.1149887446131785,
+    "p_value": 0.00012683967143114556,
+    "ci_low": -0.12320055397428467,
+    "ci_high": -0.050724737782676915
+   }
+  },
+  {
+   "age": "45-54",
+   "sex": "male",
+   "n_dev": 797,
+   "n_holdout": 379,
+   "stratum_teeth": [
+    16,
+    27,
+    17,
+    47,
+    37,
+    33,
+    26,
+    35,
+    31,
+    46
+   ],
+   "unified": {
+    "qwk": 0.8444114177626963,
+    "inflation_factor_total": 121.48188125692653
+   },
+   "stratum_specific": {
+    "qwk": 0.8423049389703393,
+    "inflation_factor_total": 121.31110601458622
+   },
+   "qwk_difference": {
+    "key": "qwk",
+    "definition": "cdc_aap",
+    "a": "stratum",
+    "b": "unified",
+    "difference": -0.002106478792357036,
+    "se": 0.009964615079938989,
+    "df": 15,
+    "t": -0.21139590194485802,
+    "p_value": 0.835423647709033,
+    "ci_low": -0.023345553076171085,
+    "ci_high": 0.019132595491457013
+   }
+  },
+  {
+   "age": "45-54",
+   "sex": "female",
+   "n_dev": 822,
+   "n_holdout": 393,
+   "stratum_teeth": [
+    26,
+    27,
+    47,
+    34,
+    46,
+    17,
+    16,
+    42,
+    32,
+    44
+   ],
+   "unified": {
+    "qwk": 0.8282895644575266,
+    "inflation_factor_total": 137.58568085062163
+   },
+   "stratum_specific": {
+    "qwk": 0.8433973596368635,
+    "inflation_factor_total": 135.70302438964595
+   },
+   "qwk_difference": {
+    "key": "qwk",
+    "definition": "cdc_aap",
+    "a": "stratum",
+    "b": "unified",
+    "difference": 0.015107795179336914,
+    "se": 0.023559498800615718,
+    "df": 15,
+    "t": 0.6412613149029333,
+    "p_value": 0.5310297373205068,
+    "ci_low": -0.03510808783285155,
+    "ci_high": 0.06532367819152538
+   }
+  },
+  {
+   "age": "55-64",
+   "sex": "male",
+   "n_dev": 696,
+   "n_holdout": 371,
+   "stratum_teeth": [
+    26,
+    47,
+    27,
+    17,
+    16,
+    41,
+    33,
+    42,
+    45,
+    25
+   ],
+   "unified": {
+    "qwk": 0.6951399407961825,
+    "inflation_factor_total": 144.66244258021945
+   },
+   "stratum_specific": {
+    "qwk": 0.7712052894433549,
+    "inflation_factor_total": 133.23846805879438
+   },
+   "qwk_difference": {
+    "key": "qwk",
+    "definition": "cdc_aap",
+    "a": "stratum",
+    "b": "unified",
+    "difference": 0.0760653486471724,
+    "se": 0.02224506884483453,
+    "df": 15,
+    "t": 3.419425184869021,
+    "p_value": 0.0038031277948594425,
+    "ci_low": 0.028651106766903918,
+    "ci_high": 0.1234795905274409
+   }
+  },
+  {
+   "age": "55-64",
+   "sex": "female",
+   "n_dev": 701,
+   "n_holdout": 370,
+   "stratum_teeth": [
+    42,
+    27,
+    45,
+    46,
+    17,
+    16,
+    37,
+    41,
+    26,
+    31
+   ],
+   "unified": {
+    "qwk": 0.8098771156967308,
+    "inflation_factor_total": 130.25885152002715
+   },
+   "stratum_specific": {
+    "qwk": 0.8292649691233764,
+    "inflation_factor_total": 130.49795749308507
+   },
+   "qwk_difference": {
+    "key": "qwk",
+    "definition": "cdc_aap",
+    "a": "stratum",
+    "b": "unified",
+    "difference": 0.019387853426645618,
+    "se": 0.012946179143021439,
+    "df": 15,
+    "t": 1.497573393080732,
+    "p_value": 0.15499018972679002,
+    "ci_low": -0.008206274224482876,
+    "ci_high": 0.04698198107777411
+   }
+  },
+  {
+   "age": "65-+",
+   "sex": "male",
+   "n_dev": 766,
+   "n_holdout": 383,
+   "stratum_teeth": [
+    27,
+    32,
+    31,
+    33,
+    16,
+    26,
+    37,
+    44,
+    47,
+    34
+   ],
+   "unified": {
+    "qwk": 0.6991859769576865,
+    "inflation_factor_total": 139.15231053920166
+   },
+   "stratum_specific": {
+    "qwk": 0.6919402658725717,
+    "inflation_factor_total": 150.66798736533917
+   },
+   "qwk_difference": {
+    "key": "qwk",
+    "definition": "cdc_aap",
+    "a": "stratum",
+    "b": "unified",
+    "difference": -0.007245711085114737,
+    "se": 0.020061831351700057,
+    "df": 15,
+    "t": -0.3611689759569596,
+    "p_value": 0.723009519440137,
+    "ci_low": -0.05000649240279269,
+    "ci_high": 0.035515070232563214
+   }
+  },
+  {
+   "age": "65-+",
+   "sex": "female",
+   "n_dev": 745,
+   "n_holdout": 406,
+   "stratum_teeth": [
+    43,
+    41,
+    42,
+    26,
+    31,
+    14,
+    44,
+    46,
+    27,
+    16
+   ],
+   "unified": {
+    "qwk": 0.7035305742408695,
+    "inflation_factor_total": 144.43457985245257
+   },
+   "stratum_specific": {
+    "qwk": 0.6449161324991364,
+    "inflation_factor_total": 164.82525799627408
+   },
+   "qwk_difference": {
+    "key": "qwk",
+    "definition": "cdc_aap",
+    "a": "stratum",
+    "b": "unified",
+    "difference": -0.058614441741733136,
+    "se": 0.02771595422173508,
+    "df": 15,
+    "t": -2.114826762694218,
+    "p_value": 0.05159405237544034,
+    "ci_low": -0.11768959977240592,
+    "ci_high": 0.0004607162889396499
+   }
+  }
+ ]
+}

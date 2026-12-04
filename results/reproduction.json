@@ -1,0 +1,216 @@
+{
+ "definition": "lin3 (healthy / other / severe)",
+ "cohort": "NHANES 2013-2014, age 35+",
+ "n": 3165,
+ "published": {
+  "n_external": 3103,
+  "XGB10": {
+   "qwk_weighted": 0.84537,
+   "inflation_factor_total": 127.294,
+   "sensitivity_total": 0.7856,
+   "sensitivity_severe": 0.636,
+   "p_if_vs_cpi": 0.0035
+  },
+  "LGB10": {
+   "qwk_weighted": 0.82553,
+   "sensitivity_total": 0.7732,
+   "sensitivity_severe": 0.602
+  }
+ },
+ "protocols": [
+  {
+   "protocol": "Lin et al. 2026 published list",
+   "teeth": [
+    47,
+    27,
+    17,
+    26,
+    37,
+    16,
+    42,
+    46,
+    36,
+    41
+   ],
+   "estimates": {
+    "qwk": 0.831735896932699,
+    "qwk_weighted": 0.84051656455287,
+    "sensitivity_total": 0.7786937696670769,
+    "sensitivity_severe": 0.6311294366520148,
+    "prev_full_total": 0.2130924268504674,
+    "prev_partial_total": 0.16593374515169632,
+    "inflation_factor_total": 128.42018762106449,
+    "prev_full_severe": 0.06355403600718167,
+    "inflation_factor_severe": 158.44610343398847
+   },
+   "se": {
+    "qwk": 0.010660430404832394,
+    "qwk_weighted": 0.020351365789233793,
+    "sensitivity_total": 0.027022481573134062,
+    "sensitivity_severe": 0.04195846593690414,
+    "prev_full_total": 0.02298192891582452,
+    "prev_partial_total": 0.01957189730747691,
+    "inflation_factor_total": 4.458849427813552,
+    "prev_full_severe": 0.010085542890176359,
+    "inflation_factor_severe": 10.54589616345285
+   },
+   "design_df": 15
+  },
+  {
+   "protocol": "Lin et al. 2026 LGB10 list",
+   "teeth": [
+    47,
+    27,
+    17,
+    26,
+    37,
+    16,
+    42,
+    46,
+    36,
+    25
+   ],
+   "estimates": {
+    "qwk": 0.8175489089347011,
+    "qwk_weighted": 0.8211623399010569,
+    "sensitivity_total": 0.7673611323720214,
+    "sensitivity_severe": 0.5973629573916384,
+    "prev_full_total": 0.2130924268504674,
+    "prev_partial_total": 0.1635188459678768,
+    "inflation_factor_total": 130.3167384708239,
+    "prev_full_severe": 0.06355403600718167,
+    "inflation_factor_severe": 167.40241215599644
+   },
+   "se": {
+    "qwk": 0.011916340117416364,
+    "qwk_weighted": 0.020690278876327888,
+    "sensitivity_total": 0.02685578887310207,
+    "sensitivity_severe": 0.03598970318134688,
+    "prev_full_total": 0.02298192891582452,
+    "prev_partial_total": 0.019630308987032108,
+    "inflation_factor_total": 4.563607900080046,
+    "prev_full_severe": 0.010085542890176359,
+    "inflation_factor_severe": 10.084641379216647
+   },
+   "design_df": 15
+  },
+  {
+   "protocol": "CPI index teeth",
+   "teeth": [
+    17,
+    16,
+    11,
+    26,
+    27,
+    36,
+    37,
+    31,
+    46,
+    47
+   ],
+   "estimates": {
+    "qwk": 0.8191216863609257,
+    "qwk_weighted": 0.821685769828489,
+    "sensitivity_total": 0.7511233373456142,
+    "sensitivity_severe": 0.6369457711007511,
+    "prev_full_total": 0.2130924268504674,
+    "prev_partial_total": 0.16005869481899923,
+    "inflation_factor_total": 133.1339275829038,
+    "prev_full_severe": 0.06355403600718167,
+    "inflation_factor_severe": 156.99923688508508
+   },
+   "se": {
+    "qwk": 0.011594177009110336,
+    "qwk_weighted": 0.018882520631129694,
+    "sensitivity_total": 0.028349115419756887,
+    "sensitivity_severe": 0.03571537601775755,
+    "prev_full_total": 0.02298192891582452,
+    "prev_partial_total": 0.018837461568943965,
+    "inflation_factor_total": 5.030537107396152,
+    "prev_full_severe": 0.010085542890176359,
+    "inflation_factor_severe": 8.79757107626011
+   },
+   "design_df": 15
+  },
+  {
+   "protocol": "Modified Ramfjord, 10 teeth (Lin et al. code)",
+   "teeth": [
+    14,
+    16,
+    21,
+    24,
+    26,
+    34,
+    36,
+    41,
+    44,
+    46
+   ],
+   "estimates": {
+    "qwk": 0.7299551849921834,
+    "qwk_weighted": 0.7136442580732261,
+    "sensitivity_total": 0.553468191342893,
+    "sensitivity_severe": 0.4896764142734724,
+    "prev_full_total": 0.2130924268504674,
+    "prev_partial_total": 0.11793988007779595,
+    "inflation_factor_total": 180.67885664281377,
+    "prev_full_severe": 0.06355403600718167,
+    "inflation_factor_severe": 204.21649294334281
+   },
+   "se": {
+    "qwk": 0.011436449421208897,
+    "qwk_weighted": 0.020565960715565313,
+    "sensitivity_total": 0.02270053353684729,
+    "sensitivity_severe": 0.035722139812409126,
+    "prev_full_total": 0.02298192891582452,
+    "prev_partial_total": 0.013584317349848588,
+    "inflation_factor_total": 7.413151095167734,
+    "prev_full_severe": 0.010085542890176359,
+    "inflation_factor_severe": 14.859466065994392
+   },
+   "design_df": 15
+  }
+ ],
+ "paired_xgb10_vs_cpi": [
+  {
+   "key": "inflation_factor_total",
+   "definition": "lin3",
+   "a": "Lin et al. 2026 published list",
+   "b": "CPI index teeth",
+   "difference": -4.713739961839309,
+   "se": 2.362537670206411,
+   "df": 15,
+   "t": -1.9952020326632411,
+   "p_value": 0.06451546149909661,
+   "ci_low": -9.749369805368616,
+   "ci_high": 0.3218898816899971
+  },
+  {
+   "key": "qwk_weighted",
+   "definition": "lin3",
+   "a": "Lin et al. 2026 published list",
+   "b": "CPI index teeth",
+   "difference": 0.018830794724381095,
+   "se": 0.013088972105963789,
+   "df": 15,
+   "t": 1.4386763583827284,
+   "p_value": 0.17078082466781214,
+   "ci_low": -0.009067688922720005,
+   "ci_high": 0.04672927837148219
+  },
+  {
+   "key": "sensitivity_severe",
+   "definition": "lin3",
+   "a": "Lin et al. 2026 published list",
+   "b": "CPI index teeth",
+   "difference": -0.0058163344487363045,
+   "se": 0.020125738099248735,
+   "df": 15,
+   "t": -0.28899980810907105,
+   "p_value": 0.7765373279673297,
+   "ci_low": -0.04871332977443509,
+   "ci_high": 0.03708066087696248
+  }
+ ],
+ "note": "Our cohort is n = 3165 vs 3,103 in the paper (inclusion steps differ slightly; see README)."
+}

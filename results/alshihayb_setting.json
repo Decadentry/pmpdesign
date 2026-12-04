@@ -1,0 +1,88 @@
+{
+ "population": "adults 30+, NHANES 2009-2014 pooled, rankings and evaluation on the same data",
+ "n": 10683,
+ "published": {
+  "sensitivity_severe_8_teeth": "70.1-79.4%",
+  "teeth_for_90pct": 14
+ },
+ "results": {
+  "severity_mean_cal": {
+   "order": [
+    47,
+    26,
+    27,
+    16,
+    17,
+    46,
+    37,
+    36,
+    45,
+    35,
+    15,
+    25,
+    44,
+    24
+   ],
+   "k8": {
+    "sensitivity_severe": 0.5167802223641391,
+    "sensitivity_total": 0.711663316511888
+   },
+   "k14": {
+    "sensitivity_severe": 0.6728756294686945,
+    "sensitivity_total": 0.8754588674136139
+   }
+  },
+  "severity_prev_cal4": {
+   "order": [
+    27,
+    26,
+    47,
+    16,
+    17,
+    37,
+    46,
+    36,
+    45,
+    35,
+    41,
+    31,
+    42,
+    44
+   ],
+   "k8": {
+    "sensitivity_severe": 0.5167802223641391,
+    "sensitivity_total": 0.711663316511888
+   },
+   "k14": {
+    "sensitivity_severe": 0.7625226585415205,
+    "sensitivity_total": 0.9029915161625622
+   }
+  },
+  "greedy_severe_sensitivity_oracle": {
+   "order": [
+    17,
+    16,
+    27,
+    26,
+    43,
+    32,
+    37,
+    47,
+    41,
+    45,
+    36,
+    11,
+    42,
+    44
+   ],
+   "k8": {
+    "sensitivity_severe": 0.5859220452981284,
+    "sensitivity_total": 0.7155167800407147
+   },
+   "k14": {
+    "sensitivity_severe": 0.8040607391426272,
+    "sensitivity_total": 0.8620202434620243
+   }
+  }
+ }
+}

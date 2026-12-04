@@ -1,0 +1,402 @@
+{
+ "holdout": "2013-2014",
+ "n": 3165,
+ "k": 10,
+ "protocols": [
+  {
+   "protocol": "Severity ranking (mean CAL) top-10",
+   "teeth": [
+    26,
+    47,
+    16,
+    46,
+    27,
+    17,
+    37,
+    36,
+    45,
+    35
+   ],
+   "k": 10,
+   "n": 3165,
+   "mean_teeth_examined": 6.9971563981042655,
+   "no_tooth_examined": 145,
+   "estimates": {
+    "qwk": 0.7980903113429236,
+    "qwk_weighted": 0.8163010130089302,
+    "sensitivity_total": 0.7691684363144276,
+    "sensitivity_moderate_plus": 0.7687706306251774,
+    "sensitivity_severe": 0.5900791573995322,
+    "prev_full_total": 0.3644486069915998,
+    "prev_partial_total": 0.2803223651567002,
+    "inflation_factor_total": 130.0105351165516,
+    "prev_full_severe": 0.06355403600718167,
+    "prev_partial_severe": 0.03750191201645729,
+    "inflation_factor_severe": 169.46878862947491,
+    "inflation_factor_moderate_plus": 130.07780996872668
+   },
+   "se": {
+    "qwk": 0.009427242182992311,
+    "qwk_weighted": 0.016724680119688484,
+    "sensitivity_total": 0.020674289630871003,
+    "sensitivity_moderate_plus": 0.02209602316908878,
+    "sensitivity_severe": 0.03553819953589122,
+    "prev_full_total": 0.025481518211554054,
+    "prev_partial_total": 0.02182881439704982,
+    "inflation_factor_total": 3.4938663754688912,
+    "prev_full_severe": 0.010085542890176359,
+    "prev_partial_severe": 0.005658942182082541,
+    "inflation_factor_severe": 10.194045078905715,
+    "inflation_factor_moderate_plus": 3.7371771512697793
+   },
+   "design_df": 15
+  },
+  {
+   "protocol": "XGBoost-SHAP ranking top-10",
+   "teeth": [
+    27,
+    26,
+    47,
+    16,
+    17,
+    42,
+    46,
+    37,
+    41,
+    31
+   ],
+   "k": 10,
+   "n": 3165,
+   "mean_teeth_examined": 7.4742496050552925,
+   "no_tooth_examined": 72,
+   "estimates": {
+    "qwk": 0.8049744669004958,
+    "qwk_weighted": 0.8135938772891951,
+    "sensitivity_total": 0.7646896317062005,
+    "sensitivity_moderate_plus": 0.7644438827999132,
+    "sensitivity_severe": 0.6147067069351607,
+    "prev_full_total": 0.3644486069915998,
+    "prev_partial_total": 0.27869007105624427,
+    "inflation_factor_total": 130.77200978503754,
+    "prev_full_severe": 0.06355403600718167,
+    "prev_partial_severe": 0.03906709218641328,
+    "inflation_factor_severe": 162.67920761526355,
+    "inflation_factor_moderate_plus": 130.81404959868604
+   },
+   "se": {
+    "qwk": 0.00965025501767824,
+    "qwk_weighted": 0.02102872540136627,
+    "sensitivity_total": 0.02569715332261575,
+    "sensitivity_moderate_plus": 0.024751590562849382,
+    "sensitivity_severe": 0.04255321645934385,
+    "prev_full_total": 0.025481518211554054,
+    "prev_partial_total": 0.021303097036827593,
+    "inflation_factor_total": 4.391765357404621,
+    "prev_full_severe": 0.010085542890176359,
+    "prev_partial_severe": 0.00726981487235312,
+    "inflation_factor_severe": 11.308611005854964,
+    "inflation_factor_moderate_plus": 4.232207063509418
+   },
+   "design_df": 15
+  },
+  {
+   "protocol": "LightGBM-SHAP ranking top-10",
+   "teeth": [
+    27,
+    26,
+    16,
+    42,
+    47,
+    17,
+    46,
+    41,
+    37,
+    31
+   ],
+   "k": 10,
+   "n": 3165,
+   "mean_teeth_examined": 7.4742496050552925,
+   "no_tooth_examined": 72,
+   "estimates": {
+    "qwk": 0.8049744669004958,
+    "qwk_weighted": 0.8135938772891951,
+    "sensitivity_total": 0.7646896317062005,
+    "sensitivity_moderate_plus": 0.7644438827999132,
+    "sensitivity_severe": 0.6147067069351607,
+    "prev_full_total": 0.3644486069915998,
+    "prev_partial_total": 0.27869007105624427,
+    "inflation_factor_total": 130.77200978503754,
+    "prev_full_severe": 0.06355403600718167,
+    "prev_partial_severe": 0.03906709218641328,
+    "inflation_factor_severe": 162.67920761526355,
+    "inflation_factor_moderate_plus": 130.81404959868604
+   },
+   "se": {
+    "qwk": 0.00965025501767824,
+    "qwk_weighted": 0.02102872540136627,
+    "sensitivity_total": 0.02569715332261575,
+    "sensitivity_moderate_plus": 0.024751590562849382,
+    "sensitivity_severe": 0.04255321645934385,
+    "prev_full_total": 0.025481518211554054,
+    "prev_partial_total": 0.021303097036827593,
+    "inflation_factor_total": 4.391765357404621,
+    "prev_full_severe": 0.010085542890176359,
+    "prev_partial_severe": 0.00726981487235312,
+    "inflation_factor_severe": 11.308611005854964,
+    "inflation_factor_moderate_plus": 4.232207063509418
+   },
+   "design_df": 15
+  },
+  {
+   "protocol": "Greedy QWK selection top-10",
+   "teeth": [
+    17,
+    27,
+    26,
+    16,
+    43,
+    33,
+    45,
+    47,
+    37,
+    41
+   ],
+   "k": 10,
+   "n": 3165,
+   "mean_teeth_examined": 7.76303317535545,
+   "no_tooth_examined": 14,
+   "estimates": {
+    "qwk": 0.8382496964951497,
+    "qwk_weighted": 0.8427318787226414,
+    "sensitivity_total": 0.7878175013965768,
+    "sensitivity_moderate_plus": 0.7855817590639853,
+    "sensitivity_severe": 0.6421470140022517,
+    "prev_full_total": 0.3644486069915998,
+    "prev_partial_total": 0.28711899094758514,
+    "inflation_factor_total": 126.93295061702538,
+    "prev_full_severe": 0.06355403600718167,
+    "prev_partial_severe": 0.040811034449803295,
+    "inflation_factor_severe": 155.72757922946496,
+    "inflation_factor_moderate_plus": 127.29419802102998
+   },
+   "se": {
+    "qwk": 0.006402141988575714,
+    "qwk_weighted": 0.012354838101643506,
+    "sensitivity_total": 0.018488018105716635,
+    "sensitivity_moderate_plus": 0.017059422070720205,
+    "sensitivity_severe": 0.03752719722405786,
+    "prev_full_total": 0.025481518211554054,
+    "prev_partial_total": 0.02301508957210953,
+    "inflation_factor_total": 2.9790757000744987,
+    "prev_full_severe": 0.010085542890176359,
+    "prev_partial_severe": 0.006767401376587985,
+    "inflation_factor_severe": 9.111608955226215,
+    "inflation_factor_moderate_plus": 2.764018710964707
+   },
+   "design_df": 15
+  },
+  {
+   "protocol": "Lin et al. 2026 published list",
+   "teeth": [
+    47,
+    27,
+    17,
+    26,
+    37,
+    16,
+    42,
+    46,
+    36,
+    41
+   ],
+   "k": 10,
+   "n": 3165,
+   "mean_teeth_examined": 7.1810426540284364,
+   "no_tooth_examined": 71,
+   "estimates": {
+    "qwk": 0.8068677724039892,
+    "qwk_weighted": 0.8222129681550232,
+    "sensitivity_total": 0.7729036209926514,
+    "sensitivity_moderate_plus": 0.7726578853408165,
+    "sensitivity_severe": 0.6311294366520148,
+    "prev_full_total": 0.3644486069915998,
+    "prev_partial_total": 0.2816836480095352,
+    "inflation_factor_total": 129.38223768646412,
+    "prev_full_severe": 0.06355403600718167,
+    "prev_partial_severe": 0.04011082294217444,
+    "inflation_factor_severe": 158.4461034339884,
+    "inflation_factor_moderate_plus": 129.42338633597245
+   },
+   "se": {
+    "qwk": 0.009367448254957418,
+    "qwk_weighted": 0.021690565872337468,
+    "sensitivity_total": 0.02696684006242461,
+    "sensitivity_moderate_plus": 0.025984751718169455,
+    "sensitivity_severe": 0.04195846593690432,
+    "prev_full_total": 0.025481518211554054,
+    "prev_partial_total": 0.021829226095482216,
+    "inflation_factor_total": 4.511597962086329,
+    "prev_full_severe": 0.010085542890176359,
+    "prev_partial_severe": 0.006957909478908285,
+    "inflation_factor_severe": 10.545896163452857,
+    "inflation_factor_moderate_plus": 4.349332430159117
+   },
+   "design_df": 15
+  },
+  {
+   "protocol": "CPI index teeth",
+   "teeth": [
+    17,
+    16,
+    11,
+    26,
+    27,
+    36,
+    37,
+    31,
+    46,
+    47
+   ],
+   "k": 10,
+   "n": 3165,
+   "mean_teeth_examined": 7.094154818325435,
+   "no_tooth_examined": 73,
+   "estimates": {
+    "qwk": 0.7621105978314051,
+    "qwk_weighted": 0.777437042372684,
+    "sensitivity_total": 0.7176665187953174,
+    "sensitivity_moderate_plus": 0.7139855885631716,
+    "sensitivity_severe": 0.6369457711007511,
+    "prev_full_total": 0.3644486069915998,
+    "prev_partial_total": 0.2615525630594642,
+    "inflation_factor_total": 139.34048388917606,
+    "prev_full_severe": 0.06355403600718167,
+    "prev_partial_severe": 0.04048047447115923,
+    "inflation_factor_severe": 156.99923688508505,
+    "inflation_factor_moderate_plus": 140.0588493687114
+   },
+   "se": {
+    "qwk": 0.010982932642608212,
+    "qwk_weighted": 0.02317856532185409,
+    "sensitivity_total": 0.030587359229882708,
+    "sensitivity_moderate_plus": 0.030855730003313715,
+    "sensitivity_severe": 0.03571537601775759,
+    "prev_full_total": 0.025481518211554054,
+    "prev_partial_total": 0.020288902358849843,
+    "inflation_factor_total": 5.938025058840735,
+    "prev_full_severe": 0.010085542890176359,
+    "prev_partial_severe": 0.006520985747373383,
+    "inflation_factor_severe": 8.797571076260084,
+    "inflation_factor_moderate_plus": 6.051461712971714
+   },
+   "design_df": 15
+  },
+  {
+   "protocol": "Ramfjord (with substitutes)",
+   "teeth": [
+    16,
+    21,
+    24,
+    36,
+    41,
+    44
+   ],
+   "k": 6,
+   "n": 3165,
+   "mean_teeth_examined": 5.1260663507109,
+   "no_tooth_examined": 28,
+   "estimates": {
+    "qwk": 0.60165248950164,
+    "qwk_weighted": 0.5779507204766756,
+    "sensitivity_total": 0.4792822547325771,
+    "sensitivity_moderate_plus": 0.45672268374045044,
+    "sensitivity_severe": 0.35188399599543707,
+    "prev_full_total": 0.3644486069915998,
+    "prev_partial_total": 0.1746737500930808,
+    "inflation_factor_total": 208.64532123309374,
+    "prev_full_severe": 0.06355403600718167,
+    "prev_partial_severe": 0.022363648151844974,
+    "inflation_factor_severe": 284.1845640552994,
+    "inflation_factor_moderate_plus": 218.95124450798835
+   },
+   "se": {
+    "qwk": 0.012033827325910325,
+    "qwk_weighted": 0.01887028182704414,
+    "sensitivity_total": 0.01979547671225886,
+    "sensitivity_moderate_plus": 0.017363406949947716,
+    "sensitivity_severe": 0.04297326333798446,
+    "prev_full_total": 0.025481518211554054,
+    "prev_partial_total": 0.015169277636991578,
+    "inflation_factor_total": 8.621968163586557,
+    "prev_full_severe": 0.010085542890176359,
+    "prev_partial_severe": 0.0020879762630499517,
+    "inflation_factor_severe": 34.65405173388922,
+    "inflation_factor_moderate_plus": 8.326366095495645
+   },
+   "design_df": 15
+  }
+ ],
+ "random_10_tooth_500_draws": {
+  "qwk": {
+   "mean": 0.702195893136846,
+   "p2.5": 0.6150654411573404,
+   "p97.5": 0.7793413320365085
+  },
+  "qwk_weighted": {
+   "mean": 0.69235525885618,
+   "p2.5": 0.5949286551807557,
+   "p97.5": 0.7785937423299852
+  },
+  "sensitivity_total": {
+   "mean": 0.60270618867964,
+   "p2.5": 0.48699582691538473,
+   "p97.5": 0.7079475021171521
+  },
+  "sensitivity_moderate_plus": {
+   "mean": 0.589608118785356,
+   "p2.5": 0.4706460035351694,
+   "p97.5": 0.7013501694222347
+  },
+  "sensitivity_severe": {
+   "mean": 0.4716298935961056,
+   "p2.5": 0.3848638199573932,
+   "p97.5": 0.5806216057163113
+  },
+  "prev_full_total": {
+   "mean": 0.3644486069915998,
+   "p2.5": 0.3644486069915998,
+   "p97.5": 0.3644486069915998
+  },
+  "prev_partial_total": {
+   "mean": 0.21965543088951114,
+   "p2.5": 0.1774849507300342,
+   "p97.5": 0.25801048096977874
+  },
+  "inflation_factor_total": {
+   "mean": 167.4879477647185,
+   "p2.5": 141.25341999977033,
+   "p97.5": 205.34062663842633
+  },
+  "prev_full_severe": {
+   "mean": 0.06355403600718167,
+   "p2.5": 0.06355403600718167,
+   "p97.5": 0.06355403600718167
+  },
+  "prev_partial_severe": {
+   "mean": 0.02997398323967015,
+   "p2.5": 0.02445964907143365,
+   "p97.5": 0.036900846436242085
+  },
+  "inflation_factor_severe": {
+   "mean": 214.5712088219406,
+   "p2.5": 172.2292206498914,
+   "p97.5": 259.83236005256384
+  },
+  "inflation_factor_moderate_plus": {
+   "mean": 171.3914703562644,
+   "p2.5": 142.58217881242885,
+   "p97.5": 212.47434554497406
+  }
+ },
+ "note": "The Lin 2026 list was derived by its authors on 2009-2012 only (per their released code documentation), so 2013-2014 is an external test for it too."
+}

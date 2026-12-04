@@ -1,0 +1,14 @@
+{
+  "title": "pmpdesign: design and evaluation of partial-mouth periodontal examination protocols",
+  "description": "Open, tested Python package to design and evaluate partial-mouth periodontal examination protocols against the full-mouth CDC/AAP reference: tooth rankings by clinical severity, XGBoost/LightGBM SHAP and greedy agreement maximisation, reference protocols (CPI, Ramfjord, published lists), survey-weighted prevalence, inflation factor and sensitivity, and delete-one-PSU jackknife standard errors. Includes an independent reproduction of the published external-validation values of Lin et al. (J Dent Res 2026) and a temporal hold-out analysis on public NHANES 2009-2014 data. Research and education use only; not a medical device.",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Boustani Hezarani, Hossein", "orcid": "0009-0007-8481-0498", "affiliation": "Decadentry"}
+  ],
+  "keywords": ["periodontitis", "partial-mouth examination", "epidemiology", "NHANES", "SHAP", "survey statistics", "reproducibility", "dental AI"],
+  "license": "MIT",
+  "related_identifiers": [
+    {"identifier": "10.1177/00220345261432570", "relation": "isDerivedFrom", "scheme": "doi", "resource_type": "publication-article"},
+    {"identifier": "10.1111/jcpe.13611", "relation": "references", "scheme": "doi", "resource_type": "publication-article"}
+  ]
+}

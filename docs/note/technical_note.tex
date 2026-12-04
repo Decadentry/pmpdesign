@@ -1,0 +1,139 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=2.1cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,graphicx,booktabs,hyperref,xcolor}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal}
+\setlength{\parskip}{3pt}
+\title{\textbf{pmpdesign}: reproducing and extending data-driven tooth selection\\for partial-mouth periodontal examination on NHANES\\[4pt]\large Technical note, version 1.0.0}
+\author{Hossein Boustani Hezarani\\\small Decadentry \quad ORCID \href{https://orcid.org/0009-0007-8481-0498}{0009-0007-8481-0498}}
+\date{4 December 2026}
+\begin{document}\sloppy
+\maketitle
+\begin{abstract}
+\noindent Partial-mouth periodontal examination (PMPE) saves time in surveys but under-detects periodontitis.
+Lin et al.\ proposed a 10-tooth protocol chosen by SHAP importance of gradient-boosted models on NHANES
+2009--2014~\cite{lin2026}, and Alshihayb et al.\ proposed ranking teeth by population
+severity~\cite{alshihayb2022}. We release \texttt{pmpdesign}, an independent, tested Python package that
+applies any tooth set to full-mouth data and reports agreement, sensitivity, survey-weighted prevalence
+and the inflation factor (IF) with design-based uncertainty. With the authors' three-level rule, the published
+10-tooth list gave a weighted quadratic weighted kappa (QWK) of 0.841 and IF 128.4\% on NHANES 2013--2014
+(published: 0.845, 127.3\%). On a temporal hold-out with the full four-level CDC/AAP definition, data-driven
+10-tooth sets beat the CPI index teeth on agreement and prevalence bias (published list vs CPI: IF $-10.0$
+points, 95\% CI $-15.7$ to $-4.2$) with similar severe sensitivity, but SHAP rankings
+added little over a simple severity ranking, a greedy selection did better (QWK 0.838 vs 0.805), and
+every data-driven set and CPI missed 36--41\% of severe cases. Research and education use only.
+\end{abstract}
+
+\section{Background}
+Full-mouth examination at six sites per tooth is the reference for periodontal surveillance; the CDC/AAP case
+definitions classify periodontitis from interproximal attachment loss (CAL) and probing depth
+(PD)~\cite{eke2012}. Partial protocols such as the WHO CPI index teeth~\cite{ainamo1982} or the Ramfjord
+teeth~\cite{ramfjord1959} examine fewer teeth and underestimate prevalence and severity~\cite{susin2005,kingman2008},
+which also biases association studies~\cite{alshihayb2020}. Two NHANES studies proposed data-driven tooth
+selection: a ranking by population clinical severity~\cite{alshihayb2022} and a ranking by mean absolute
+SHAP value of XGBoost and LightGBM models~\cite{lin2026,chen2016,lundberg2020}. Lin et al.\ released MIT-licensed
+reproduction code with a 2009--2012 development / 2013--2014 external split.
+
+\section{Software}
+\texttt{pip install "pmpdesign[ml] @ git+https://github.com/Decadentry/pmpdesign"} gives a Python package and CLI.
+Input: NHANES 2009--2014 \texttt{OHXPER}/\texttt{DEMO} files (download script) or a long CSV
+(\texttt{id, tooth, site, pd, cal}; FDI tooth numbers, six NHANES site codes). Output: estimates, jackknife SEs and
+design degrees of freedom per protocol (table or JSON). Example:
+\texttt{pmpdesign evaluate lin2026 cpi 16,26,36,46 --nhanes data/raw --cycles H}, or in Python
+\texttt{evaluate(nhanes.load("data/raw","H",35), Protocol("molars",[16,26,36,46]))}. Built in: CDC/AAP and the
+three-level rule, CPI, Ramfjord with substitutes (16$\to$17, 21$\to$11, 24$\to$25, 36$\to$37, 41$\to$31,
+44$\to$45), the published XGB10/LGB10 lists, rankings (\texttt{severity}, \texttt{xgb}, \texttt{lgb},
+\texttt{greedy}). 55 tests cover the case definitions (hand-built cases), partial-mouth monotonicity, QWK against
+scikit-learn, the jackknife, input validation and the CLI; CI runs on Python 3.10--3.12. Version 1.0.0 is archived
+on Zenodo (DOI on the repository page).
+
+\section{Methods}
+\textbf{Data.} NHANES 2009--2010, 2011--2012 and 2013--2014 periodontal exams (public domain; six sites on all
+teeth except third molars), complete exam status, at least one tooth probed. Mobile examination centre weights
+were divided by the number of cycles; standard errors use the delete-one-PSU jackknife within strata~\cite{rust1996},
+with $t$-based intervals and tests on the design degrees of freedom (15 for 2013--2014).
+\textbf{Reference and protocols.} The full-mouth CDC/AAP level (none, mild, moderate, severe) from all interproximal
+sites; a protocol applies the same rule to its teeth only, so it can miss but never add disease. The inflation
+factor is $100\times$ full-mouth / partial-mouth prevalence. QWK~\cite{cohen1968} is reported unweighted
+(persons) and survey-weighted.
+\textbf{Rankings} were derived on 2009--2012 adults aged 35+ ($n=6{,}220$) and evaluated on 2013--2014
+($n=3{,}165$): severity (weighted mean of the tooth's maximum interproximal CAL), XGBoost- and LightGBM-SHAP
+(exact TreeSHAP of models predicting the four-level CDC/AAP class from 56 tooth features), and greedy forward
+selection maximising QWK. References: the published list, CPI, Ramfjord with substitutes, and 500 random
+10-tooth sets. \textbf{Reproduction} used the authors' three-level rule and survey-weighted QWK: severe as in CDC/AAP;
+``other'' = CAL $\ge 3$\,mm on 2 teeth and (PD $\ge 4$\,mm on 2 teeth or one PD $\ge 5$\,mm site); otherwise
+healthy. Unlike CDC/AAP moderate, CAL $\ge 4$\,mm on 2 teeth without deeper pockets is ``healthy'', so its
+``any periodontitis'' prevalence (21\%) is lower than CDC/AAP total (36\%), and IFs differ between the two
+definitions for the same tooth list (128.4\% vs 129.4\%). The analysis plan was written before the hold-out evaluation; later amendments (after
+finding the authors' code and after independent review) are listed in the repository.
+
+\section{Results}
+The full-mouth weighted prevalence for adults 30+ in 2009--2014 was 42.2\% total and 7.8\% severe, as published
+(42\%, 7.8\%)~\cite{eke2018}.
+
+\textbf{Reproduction.} With the three-level rule, the published XGB10 list gave weighted QWK 0.841 (95\% CI
+0.797--0.884), IF 128.4\% (118.9--137.9) and sensitivity 77.9\% (any) and 63.1\% (severe), against the published
+0.845, 127.3\%, 78.6\% and 63.6\%: agreement within sampling error, with a 2\% larger cohort (3,165 vs 3,103).
+The IF difference from CPI was $-4.7$ points (SE 2.4; $p=0.065$), weaker evidence than the published $P=0.0035$.
+
+\begin{table}[h]\centering\small
+\begin{tabular}{lcccc}\toprule
+Protocol (10 teeth unless stated) & QWK (95\% CI) & Sens.\ total & Sens.\ severe & IF total \% (95\% CI)\\\midrule
+Greedy QWK selection & 0.838 (0.825--0.852) & 78.8 & 64.2 & 126.9 (120.6--133.3)\\
+Published list (Lin et al.) & 0.807 (0.787--0.827) & 77.3 & 63.1 & 129.4 (119.8--139.0)\\
+XGBoost-/LightGBM-SHAP (same set) & 0.805 (0.784--0.826) & 76.5 & 61.5 & 130.8 (121.4--140.1)\\
+Severity ranking (mean CAL) & 0.798 (0.778--0.818) & 76.9 & 59.0 & 130.0 (122.6--137.5)\\
+CPI index teeth & 0.762 (0.739--0.786) & 71.8 & 63.7 & 139.3 (126.7--152.0)\\
+Ramfjord, 6 teeth & 0.602 (0.576--0.627) & 47.9 & 35.2 & 208.6 (190.3--227.0)\\
+Random sets, mean (2.5--97.5 pct) & 0.702 (0.615--0.779) & 60.3 & 47.2 & 167.5 (141.3--205.3)\\\bottomrule
+\end{tabular}
+\caption{Temporal hold-out (NHANES 2013--2014, adults 35+), four-level CDC/AAP definition; sensitivities in \%.}
+\end{table}
+
+\textbf{Hold-out.} All data-driven sets beat CPI and random sets on QWK and IF (published list vs CPI: IF
+$-10.0$, QWK $+0.045$, 95\% CI 0.030--0.059, from unrounded values), while severe sensitivity was similar to CPI
+(59.0--64.2\% vs 63.7\%). XGBoost-SHAP was not better than the severity ranking (QWK $+0.007$, $p=0.49$). Greedy
+selection exceeded the SHAP set (QWK $+0.033$, 95\% CI 0.016--0.050); it chose canines and premolars, so only
+14 people had no selected tooth present, against 71--73 for the SHAP sets and CPI and 145 for the severity set.
+Our XGBoost-SHAP set shared 9 of 10 teeth with the published list; tooth 36 never entered our top 10 in 30
+bootstrap replicates, and teeth 41, 43 and 31 competed for the last two places (selected in 63\%, 60\% and 47\%).
+Sensitivity for severe periodontitis stayed at 59--64\% with 10 teeth; 23--24 teeth were needed for 90\%.
+In the population of Alshihayb et al.\ (adults 30+, 2009--2014, in-sample), severity rankings reached
+67.3--76.3\% with 14 teeth and a greedy set chosen on the same data 80.4\%, below the published 90\%; the
+difference therefore most likely reflects definitions (case definition, sites, how sensitivity is computed),
+although our severity metric only approximates theirs. Stratum-specific protocols (age $\times$ sex)
+were not consistently better than the unified set (gains in men 55--64, losses in women 35--44 and 65+).
+
+\begin{figure}[h]\centering
+\includegraphics[width=\linewidth]{../figures/curves_holdout.png}
+\caption{QWK and inflation factor against the number of teeth examined, by ranking (hold-out).}
+\end{figure}
+
+\section{Limitations}
+US data without third molars; partial exams simulated from full-mouth data; mild periodontitis fell from 8.6\% to
+0.7\% between 2009--2010 and 2013--2014 (cause not identified), so the four-level QWK mostly reflects three
+levels; with mild merged into none the ranking of protocols was unchanged (QWK greedy 0.842, published list
+0.811, XGBoost-SHAP 0.807, severity 0.800, CPI 0.775); missing index teeth are not substituted in data-driven sets; 15 design degrees
+of freedom and no multiplicity adjustment; our severity metric only approximates that of Alshihayb et al.
+
+\section{Availability}
+Code (MIT), tests, results and this note: \url{https://github.com/Decadentry/pmpdesign}; archived on Zenodo
+(software DOI on the repository page). NHANES files are downloaded by script, never redistributed. The authors
+of the source papers did not review or endorse this tool. Research and education use only; not a medical device.
+
+\begin{thebibliography}{99}\small
+\bibitem{lin2026} Lin N, Wang C, Shan Y, Wu Z. Data-driven tooth selection enhances partial-mouth periodontal screening. \emph{J Dent Res}. 2026;105(13):1712--1720. doi:10.1177/00220345261432570
+\bibitem{alshihayb2022} Alshihayb TS, Sharma P, Dietrich T, Heaton B. Exploring periodontitis misclassification mechanisms under partial-mouth protocols. \emph{J Clin Periodontol}. 2022;49(5):448--457. doi:10.1111/jcpe.13611
+\bibitem{alshihayb2020} Alshihayb TS, Kaye EA, Zhao Y, Leone CW, Heaton B. The impact of periodontitis exposure misclassification bias from partial-mouth measurements on association with diabetes and cardiovascular disease. \emph{J Clin Periodontol}. 2020;47(12):1457--1465. doi:10.1111/jcpe.13376
+\bibitem{eke2012} Eke PI, Page RC, Wei L, Thornton-Evans G, Genco RJ. Update of the case definitions for population-based surveillance of periodontitis. \emph{J Periodontol}. 2012;83(12):1449--1454. doi:10.1902/jop.2012.110664
+\bibitem{eke2018} Eke PI, Thornton-Evans GO, Wei L, Borgnakke WS, Dye BA, Genco RJ. Periodontitis in US adults: National Health and Nutrition Examination Survey 2009--2014. \emph{J Am Dent Assoc}. 2018;149(7):576--588.e6. doi:10.1016/j.adaj.2018.04.023
+\bibitem{ainamo1982} Ainamo J, Barmes D, Beagrie G, Cutress T, Martin J, Sardo-Infirri J. Development of the World Health Organization (WHO) community periodontal index of treatment needs (CPITN). \emph{Int Dent J}. 1982;32(3):281--291.
+\bibitem{ramfjord1959} Ramfjord SP. Indices for prevalence and incidence of periodontal disease. \emph{J Periodontol}. 1959;30(1):51--59. doi:10.1902/jop.1959.30.1.51
+\bibitem{susin2005} Susin C, Kingman A, Albandar JM. Effect of partial recording protocols on estimates of prevalence of periodontal disease. \emph{J Periodontol}. 2005;76(2):262--267. doi:10.1902/jop.2005.76.2.262
+\bibitem{kingman2008} Kingman A, Susin C, Albandar JM. Effect of partial recording protocols on severity estimates of periodontal disease. \emph{J Clin Periodontol}. 2008;35(8):659--667. doi:10.1111/j.1600-051X.2008.01243.x
+\bibitem{chen2016} Chen T, Guestrin C. XGBoost: a scalable tree boosting system. In: \emph{Proc 22nd ACM SIGKDD}. 2016:785--794. doi:10.1145/2939672.2939785
+\bibitem{lundberg2020} Lundberg SM, Erion G, Chen H, et al. From local explanations to global understanding with explainable AI for trees. \emph{Nat Mach Intell}. 2020;2:56--67. doi:10.1038/s42256-019-0138-9
+\bibitem{cohen1968} Cohen J. Weighted kappa: nominal scale agreement with provision for scaled disagreement or partial credit. \emph{Psychol Bull}. 1968;70(4):213--220. doi:10.1037/h0026256
+\bibitem{rust1996} Rust KF, Rao JNK. Variance estimation for complex surveys using replication techniques. \emph{Stat Methods Med Res}. 1996;5(3):283--310. doi:10.1177/096228029600500305
+\end{thebibliography}
+\end{document}

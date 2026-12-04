@@ -1,0 +1,103 @@
+{
+ "flow_35": [
+  {
+   "cycle": "2009-2010",
+   "ohxper_records": 5037,
+   "exam_complete": 4086,
+   "age_35_plus": 3649,
+   "with_probed_tooth": 3308
+  },
+  {
+   "cycle": "2011-2012",
+   "ohxper_records": 4365,
+   "exam_complete": 3685,
+   "age_35_plus": 3271,
+   "with_probed_tooth": 2912
+  },
+  {
+   "cycle": "2013-2014",
+   "ohxper_records": 4669,
+   "exam_complete": 3982,
+   "age_35_plus": 3523,
+   "with_probed_tooth": 3165
+  }
+ ],
+ "flow_30": [
+  {
+   "cycle": "2009-2010",
+   "ohxper_records": 5037,
+   "exam_complete": 4086,
+   "age_30_plus": 4086,
+   "with_probed_tooth": 3743
+  },
+  {
+   "cycle": "2011-2012",
+   "ohxper_records": 4365,
+   "exam_complete": 3685,
+   "age_30_plus": 3685,
+   "with_probed_tooth": 3323
+  },
+  {
+   "cycle": "2013-2014",
+   "ohxper_records": 4669,
+   "exam_complete": 3982,
+   "age_30_plus": 3982,
+   "with_probed_tooth": 3617
+  }
+ ],
+ "n_35": 9385,
+ "n_dev": 6220,
+ "n_holdout": 3165,
+ "n_30": 10683,
+ "weighted_prevalence_30_plus_2009_2014": {
+  "total": 0.42224751751791256,
+  "mild_only": 0.043052789815769966,
+  "moderate_plus": 0.3791947277021427,
+  "severe": 0.07822327245040342,
+  "moderate_only": 0.30097145525173924
+ },
+ "weighted_prevalence_35_plus_dev": {
+  "total": 0.4888733550592596,
+  "mild_only": 0.060188434929247726,
+  "moderate_plus": 0.4286849201300118,
+  "severe": 0.09812580680025483,
+  "moderate_only": 0.33055911332975696
+ },
+ "weighted_prevalence_35_plus_holdout": {
+  "total": 0.3644486069915998,
+  "mild_only": 0.006647609080817346,
+  "moderate_plus": 0.3578009979107825,
+  "severe": 0.06355403600718167,
+  "moderate_only": 0.29424696190360083
+ },
+ "mean_teeth_present_holdout": 22.403791469194314,
+ "unweighted_level_counts_holdout": [
+  1717,
+  22,
+  1123,
+  303
+ ],
+ "weighted_prevalence_35_plus_by_cycle": {
+  "2009-2010": {
+   "total": 0.5042069578326782,
+   "mild_only": 0.08649780775888251,
+   "moderate_plus": 0.4177091500737957,
+   "severe": 0.093723707609892,
+   "moderate_only": 0.3239854424639037
+  },
+  "2011-2012": {
+   "total": 0.4743542729428376,
+   "mild_only": 0.03527661543127446,
+   "moderate_plus": 0.43907765751156314,
+   "severe": 0.10229406657416203,
+   "moderate_only": 0.3367835909374012
+  },
+  "2013-2014": {
+   "total": 0.3644486069915998,
+   "mild_only": 0.006647609080817346,
+   "moderate_plus": 0.3578009979107825,
+   "severe": 0.06355403600718167,
+   "moderate_only": 0.29424696190360083
+  }
+ }
+}

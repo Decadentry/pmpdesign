@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pmpdesign"
+version = "1.0.0"
+description = "Design and evaluate partial-mouth periodontal examination protocols against the full-mouth CDC/AAP reference on NHANES 2009-2014 (data-driven tooth selection, survey-weighted bias, design-based SEs). Research and education use only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Hossein Boustani Hezarani"}]
+keywords = ["periodontitis", "partial-mouth examination", "epidemiology", "NHANES", "SHAP", "survey statistics", "dental AI"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = ["numpy>=1.23", "pandas>=1.5", "scipy>=1.9"]
+
+[project.optional-dependencies]
+ml = ["xgboost>=1.7", "lightgbm>=4.0"]
+figures = ["matplotlib>=3.6"]
+dev = ["pytest>=7", "ruff>=0.4", "scikit-learn>=1.2"]
+
+[project.scripts]
+pmpdesign = "pmpdesign.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Decadentry/pmpdesign"
+Source = "https://github.com/Decadentry/pmpdesign"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
