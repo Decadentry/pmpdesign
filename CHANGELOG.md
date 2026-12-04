@@ -1,7 +1,7 @@
 # Changelog
 
 ## Unreleased
-- README, CITATION.cff and technical note: Zenodo DOIs added (software 10.5281/zenodo.24843912, version 1.0.0 10.5281/zenodo.24843914).
+- README, CITATION.cff and technical note: Zenodo DOIs added (software 10.5281/zenodo.24843912, version 1.0.0 10.5281/zenodo.24843914; technical note 10.5281/zenodo.24843993).
 
 ## 1.0.0 - 2026-12-04
 - First public release: CDC/AAP and 3-level case definitions on full- or partial-mouth data, protocol objects

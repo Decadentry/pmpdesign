@@ -193,7 +193,7 @@ Please cite this software and the source papers:
 
 - Boustani Hezarani H. pmpdesign: design and evaluation of partial-mouth periodontal examination protocols
   (version 1.0.0). Decadentry; 2026. Zenodo. doi:10.5281/zenodo.24843914 (all versions: doi:10.5281/zenodo.24843912). See [CITATION.cff](CITATION.cff).
-  Technical note: [docs/technical_note.pdf](docs/technical_note.pdf).
+  Technical note: [docs/technical_note.pdf](docs/technical_note.pdf), on Zenodo doi:10.5281/zenodo.24843993.
 
 - Lin N, Wang C, Shan Y, Wu Z. Data-Driven Tooth Selection Enhances Partial-Mouth Periodontal Screening.
   J Dent Res. 2026;105(13):1712-1720. doi:10.1177/00220345261432570
