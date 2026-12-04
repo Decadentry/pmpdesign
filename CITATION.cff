@@ -4,6 +4,14 @@ title: "pmpdesign: design and evaluation of partial-mouth periodontal examinatio
 version: 1.0.0
 date-released: 2026-12-04
 license: MIT
+doi: "10.5281/zenodo.24843912"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24843912"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24843914"
+    description: "Version 1.0.0"
 repository-code: "https://github.com/Decadentry/pmpdesign"
 authors:
   - family-names: "Boustani Hezarani"

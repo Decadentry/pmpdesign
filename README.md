@@ -1,7 +1,7 @@
 # pmpdesign
 
 [![tests](https://github.com/Decadentry/pmpdesign/actions/workflows/tests.yml/badge.svg)](https://github.com/Decadentry/pmpdesign/actions/workflows/tests.yml)
-[![DOI](https://img.shields.io/badge/DOI-pending-lightgrey.svg)](#how-to-cite)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24843912.svg)](https://doi.org/10.5281/zenodo.24843912)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue.svg)](pyproject.toml)
 
@@ -189,7 +189,11 @@ The full analysis takes about 15 minutes on two CPU cores.
 
 ## How to cite
 
-Please cite this software (see [CITATION.cff](CITATION.cff); DOI to be added on release) and the source papers:
+Please cite this software and the source papers:
+
+- Boustani Hezarani H. pmpdesign: design and evaluation of partial-mouth periodontal examination protocols
+  (version 1.0.0). Decadentry; 2026. Zenodo. doi:10.5281/zenodo.24843914 (all versions: doi:10.5281/zenodo.24843912). See [CITATION.cff](CITATION.cff).
+  Technical note: [docs/technical_note.pdf](docs/technical_note.pdf).
 
 - Lin N, Wang C, Shan Y, Wu Z. Data-Driven Tooth Selection Enhances Partial-Mouth Periodontal Screening.
   J Dent Res. 2026;105(13):1712-1720. doi:10.1177/00220345261432570
